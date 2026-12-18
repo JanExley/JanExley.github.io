@@ -97,7 +97,20 @@
           <div class="project-info">
             <div class="project-meta"><span>GROUP DESIGN ROBOTICS PROJECT</span><span>IN PROGRESS</span></div>
             <h3>Autonomous Search-and-Retrieve Robot</h3>
-            <p>The goal of this two-semester team project is to develop a robot that can autonomously search an environment for coloured objects, retrieve them, and return to the starting point to place each in a matching-colour bin. Working in a team of four or five, we are integrating a state-of-the-art platform built around a Friction Lab Leo Rover 1.8 Developer Kit, with a myCobot 280 Raspberry Pi robotic arm, RPLIDAR A2M8, Intel RealSense depth camera, Intel NUC, NVIDIA Jetson Orin Nano Developer Kit, and additional hardware.</p>
+            <div class="project-details">
+              <div class="project-detail">
+                <span class="project-detail-label">Goal</span>
+                <p>Design and build a robot that autonomously searches an environment for coloured objects, retrieves them, and returns to the starting point to place each object in a matching-colour bin.</p>
+              </div>
+              <div class="project-detail">
+                <span class="project-detail-label">Methodology</span>
+                <p>Working in a team of four or five, we are integrating a Fiction Lab Leo Rover 1.8 Developer Kit with a myCobot 280 Raspberry Pi robotic arm, RPLIDAR A2M8, Intel RealSense depth camera, Intel NUC, NVIDIA Jetson Orin Nano Developer Kit, and additional hardware.</p>
+              </div>
+              <div class="project-detail">
+                <span class="project-detail-label">Future work</span>
+                <p>N/A — project currently in progress.</p>
+              </div>
+            </div>
           </div>
         </article>
 
@@ -108,7 +121,20 @@
           <div class="project-info">
             <div class="project-meta"><span>1ST SEMESTER MATHEMATICS MASTERS PROJECT</span><span>COMPLETED (Grade: 72%)</span></div>
             <h3>PDHG Algorithm used in CT Scans</h3>
-            <p>Computed-tomography (CT) image reconstruction using discretised Radon transforms and optimisation algorithms such as the PDHG algorithm to recover an image from incomplete measurements.</p>
+            <div class="project-details">
+              <div class="project-detail">
+                <span class="project-detail-label">Goal</span>
+                <p>Investigate how optimisation methods can reconstruct computed-tomography (CT) images from incomplete or limited measurements.</p>
+              </div>
+              <div class="project-detail">
+                <span class="project-detail-label">Methodology</span>
+                <p>Formulated the reconstruction problem using discretised Radon transforms and applied the Primal-Dual Hybrid Gradient (PDHG) algorithm to recover images from the resulting inverse problem.</p>
+              </div>
+              <div class="project-detail">
+                <span class="project-detail-label">Future work</span>
+                <p>N/A — project completed.</p>
+              </div>
+            </div>
             <div class="tag-row"><span>Radon transforms</span><span>PDHG</span><span>Inverse problems</span></div>
           </div>
         </article>
@@ -120,8 +146,55 @@
           <div class="project-info">
             <div class="project-meta"><span>2ND SEMESTER PHYSICS MASTERS PROJECT</span><span>COMPLETED (Grade: 73%)</span></div>
             <h3>Quantum computing: algorithms &amp; hardware</h3>
-            <p>Investigated superconducting qubit architectures, cryogenic systems &amp; thermal modelling for quantum device characterisation.</p>
+            <div class="project-details">
+              <div class="project-detail">
+                <span class="project-detail-label">Goal</span>
+                <p>Explore the relationship between quantum algorithms and the physical systems used to implement and characterise superconducting quantum devices.</p>
+              </div>
+              <div class="project-detail">
+                <span class="project-detail-label">Methodology</span>
+                <p>Investigated superconducting qubit architectures, cryogenic systems, thermal behaviour, and the hardware considerations relevant to quantum device characterisation.</p>
+              </div>
+              <div class="project-detail">
+                <span class="project-detail-label">Future work</span>
+                <p>N/A — project completed.</p>
+              </div>
+            </div>
             <div class="tag-row"><span>Quantum algorithms</span><span>Superconducting qubits</span><span>Cryogenic systems</span></div>
+          </div>
+        </article>
+
+        <article class="project-card reveal particle-detector-card">
+          <div class="project-visual particle-detector-visual" aria-label="Particle detector C++ code preview">
+            <div class="detector-console" aria-hidden="true">
+              <div class="detector-console-head"><span>particle_detector.cpp</span><span>ONLINE</span></div>
+              <div class="detector-console-code">
+                <span><b>01</b> Detector CMS(&quot;Simple-CMS&quot;);</span>
+                <span><b>02</b> CMS.add_sub_detector&lt;Tracker&gt;();</span>
+                <span><b>03</b> CMS.detect_all_particles(particles);</span>
+                <span><b>04</b> infer_particle(); <em>// Muon</em></span>
+              </div>
+              <div class="detector-status"><span>TRACKER</span><span>MUON CHAMBER</span><span>CALORIMETERS</span></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta"><span>3RD-YEAR OBJECT-ORIENTED C++ PROJECT</span><span>COMPLETED (Grade: 86%)</span></div>
+            <h3>Particle Detector Simulation</h3>
+            <div class="project-details">
+              <div class="project-detail">
+                <span class="project-detail-label">Goal</span>
+                <p>Create a reusable C++ simulation library for modelling particles, sub-detector components, and a complete particle detector.</p>
+              </div>
+              <div class="project-detail">
+                <span class="project-detail-label">Methodology</span>
+                <p>Designed an object-oriented class hierarchy using inheritance, polymorphism, abstract base classes, aggregation, smart pointers, and namespaces. Implemented tracker, calorimeter, and muon-chamber sub-detectors, then used Monte Carlo energy resolution and hit-pattern logic to infer particle types.</p>
+              </div>
+              <div class="project-detail">
+                <span class="project-detail-label">Future work</span>
+                <p>N/A — project completed.</p>
+              </div>
+            </div>
+            <div class="tag-row"><span>C++</span><span>Object-oriented design</span><span>Monte Carlo simulation</span><span>Particle physics</span></div>
           </div>
         </article>
 
@@ -135,7 +208,20 @@
           <div class="project-info">
             <div class="project-meta"><span>PHD</span><span>FUTURE PROJECT</span></div>
             <h3>Autonomous robotics &amp; gas-leak localisation</h3>
-            <p>I want to work on autonomous mobile robots that detect and localise gas leaks in industrial facilities. For me, the appeal is in joining up the whole problem: sensing, modelling, localisation and decisions in the real world.</p>
+            <div class="project-details">
+              <div class="project-detail">
+                <span class="project-detail-label">Goal</span>
+                <p>Develop autonomous mobile robots that can detect, localise, and support safe responses to gas leaks in industrial environments.</p>
+              </div>
+              <div class="project-detail">
+                <span class="project-detail-label">Methodology</span>
+                <p>Combine environmental sensing, gas-concentration modelling, localisation algorithms, and autonomous decision-making to address the complete real-world problem.</p>
+              </div>
+              <div class="project-detail">
+                <span class="project-detail-label">Future work</span>
+                <p>Planned as future PhD research; the detailed project scope is still to be defined.</p>
+              </div>
+            </div>
             <div class="tag-row"><span>Autonomous systems</span><span>Sensing &amp; localisation</span><span>Robotics &amp; AI</span></div>
           </div>
         </article>
